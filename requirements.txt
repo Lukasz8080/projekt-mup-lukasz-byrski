@@ -1,0 +1,5 @@
+PyMPDATA
+open-atmos-jupyter-utils
+numpy
+matplotlib
+scipy
